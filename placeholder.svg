@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#1c1c1f"/>
+  <rect x="80" y="60" width="240" height="180" rx="12" fill="#242428" stroke="#c9a227" stroke-width="2" opacity="0.6"/>
+  <path d="M200 90 C185 90 175 110 175 130 L175 160 C160 165 150 180 150 200 C150 220 165 230 180 225 L180 250 C180 265 188 275 200 275 C212 275 220 265 220 250 L220 225 C235 230 250 220 250 200 C250 180 240 165 225 160 L225 130 C225 110 215 90 200 90 Z" fill="#c9a227" opacity="0.4"/>
+  <text x="200" y="155" text-anchor="middle" fill="#9a9690" font-family="sans-serif" font-size="14">Guitar Case</text>
+</svg>
